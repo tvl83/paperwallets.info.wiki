@@ -9,7 +9,7 @@ Before starting, keep in mind that there is some currency that we cannot support
 
 ## Step one: download a local copy of the website
 
-Download https://github.com/tvl83/paperwallets.info/archive/master.zip, extract it on your disk and open index.html with your browser.
+Download https://github.com/tvl83/paperwallets.info/archive/v1.0.0.zip, extract it on your disk and open index.html with your browser.
 
 ## Step two: Find the prefixes for the address format of your currency
 
